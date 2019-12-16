@@ -20,4 +20,5 @@ Save the file
 Done.
 The game should now launch with Rift installed when you launch it using the 1.13.2-rift-1.0.4-SNAPSHOT profile in the vanilla launcher.
 Image of how the json file should look like after the edit:
+
 ![fix rift](https://cdn.discordapp.com/attachments/453662800460644354/583231990652993546/rift.png)
