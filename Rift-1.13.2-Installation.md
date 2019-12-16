@@ -11,7 +11,7 @@ If you need further help with MultiMC, Masady made a video here: [https://www.yo
 
 **Option 2 - To install Rift 1.13.2 to the vanilla launcher:**
 
-First download the Rift installer from here: [https://www.jitpack.io/com/github/Chocohead/Rift/ jitpack-aeee80c1fb-1/Rift-jitpack-aeee80c1fb-1.jar](https://www.jitpack.io/com/github/Chocohead/Rift/ jitpack-aeee80c1fb-1/Rift-jitpack-aeee80c1fb-1.jar)
+First download the Rift installer from here: [https://www.jitpack.io/com/github/Chocohead/Rift/ jitpack-aeee80c1fb-1/Rift-jitpack-aeee80c1fb-1.jar](https://www.jitpack.io/com/github/Chocohead/Rift/jitpack-aeee80c1fb-1/Rift-jitpack-aeee80c1fb-1.jar)
 Close the Minecraft launcher if you have it running
 Double click the Rift jar it to run it
 If it installed successfully, then open the equivalent of the file C:\Users\xxx\AppData\Roaming\.minecraft\versions\1.13.2-rift-1.0.4-SNAPSHOT\1.13.2-rift-1.0.4-SNAPSHOT.json ( depending on your OS and user name etc.) in a text editor
