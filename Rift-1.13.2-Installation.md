@@ -1,5 +1,3 @@
-Rift 1.13.2 installation:
-
 - **Make sure you have Java 8 installed (Java 9 or newer won't work with Rift)**
 
 **Option 1 - Use the MultiMC launcher:**
